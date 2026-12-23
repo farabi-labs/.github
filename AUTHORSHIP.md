@@ -28,7 +28,7 @@ People who provide compute are acknowledged with the hardware and amount used, i
 
 ## AI assistance
 
-AI agents did much of the engineering at Farabi Labs. AI systems are not listed as authors, because they cannot approve a publication or answer for it. The people named as authors are responsible for all of the content, including parts produced with AI.
+AI systems are not listed as authors, because they cannot approve a publication or answer for it. The people named as authors are responsible for all of the content, including parts produced with AI.
 
 - **Reports** state which AI tools were used, for which tasks, and how the output was checked.
 - **Pull requests** say where AI produced a substantial part of the change. Spelling correction and simple completion need not be mentioned.
