@@ -1,0 +1,99 @@
+name: Reproduction report
+description: Report an attempt to repeat a published experiment.
+title: "[Reproduction]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Failed and partial attempts are welcome.
+  - type: input
+    id: original
+    attributes:
+      label: Original experiment or report
+      description: Link or identifier.
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Git commit
+      description: Full hash of the commit you used.
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Outcome
+      description: Choose the closest.
+      options:
+        - Agrees with the original
+        - Partly agrees
+        - Does not agree
+        - Could not be completed
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Hardware and software
+      description: Hardware, operating system and software versions.
+    validations:
+      required: true
+  - type: textarea
+    id: differences
+    attributes:
+      label: Differences from the original
+      description: List every known difference. Write none known if there are none.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: Commands and settings, in order.
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Results
+      description: Original and reproduced values, with units and number of runs. If you could not finish, say where it stopped.
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Logs and output
+      description: Links or relevant excerpts. Remove private data.
+    validations:
+      required: false
+  - type: input
+    id: credit
+    attributes:
+      label: Credit
+      description: Name or handle to use in the record. Leave empty for no credit.
+    validations:
+      required: false
+  - type: textarea
+    id: interests
+    attributes:
+      label: Interests
+      description: Any connection to the original work or to a product involved.
+    validations:
+      required: false
+  - type: textarea
+    id: ai
+    attributes:
+      label: AI assistance
+      description: Tools used, for what, and how you checked the output.
+    validations:
+      required: false
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Before submitting
+      options:
+        - label: I agree to follow the [Code of Conduct](https://github.com/farabi-labs/.github/blob/main/CODE_OF_CONDUCT.md).
+          required: true
+        - label: This issue contains no passwords, access keys or private data.
+          required: true

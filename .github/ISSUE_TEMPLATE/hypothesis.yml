@@ -1,0 +1,77 @@
+name: Hypothesis
+description: Propose a question that an experiment could answer.
+title: "[Hypothesis]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write this before running the experiment. Opening an issue does not reserve the work or commit the lab to it.
+  - type: textarea
+    id: claim
+    attributes:
+      label: Hypothesis
+      description: State one claim that a result could show to be wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: Why do you expect this? Link to earlier work where you can.
+    validations:
+      required: true
+  - type: textarea
+    id: baseline
+    attributes:
+      label: Baseline and method
+      description: What will you compare against, and how?
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Deciding result
+      description: What would support the claim, and what would count against it?
+    validations:
+      required: true
+  - type: textarea
+    id: budget
+    attributes:
+      label: Hardware and compute budget
+      description: What is needed, and who would provide it? Write unknown if you are not sure.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Known limitations
+      description: What would this experiment not show?
+    validations:
+      required: false
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your part
+      description: Would you carry out the work?
+      options:
+        - I can do it
+        - I can do part of it
+        - I am only suggesting it
+    validations:
+      required: true
+  - type: textarea
+    id: ai
+    attributes:
+      label: AI assistance
+      description: Tools used, for what, and how you checked the output.
+    validations:
+      required: false
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Before submitting
+      options:
+        - label: I agree to follow the [Code of Conduct](https://github.com/farabi-labs/.github/blob/main/CODE_OF_CONDUCT.md).
+          required: true
+        - label: This issue contains no passwords, access keys or private data.
+          required: true

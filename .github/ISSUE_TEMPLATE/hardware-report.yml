@@ -1,0 +1,88 @@
+name: Hardware report
+description: Report how a project behaves on particular hardware.
+title: "[Hardware]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Report what you observed. Reports of things that did not work are welcome.
+  - type: input
+    id: project
+    attributes:
+      label: Project and Git commit
+      description: Repository and full commit hash.
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Outcome
+      description: Choose the closest.
+      options:
+        - Works
+        - Works with changes
+        - Does not work
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware
+      description: Processor, accelerator if any, memory and storage.
+    validations:
+      required: true
+  - type: textarea
+    id: software
+    attributes:
+      label: Software
+      description: Operating system, drivers and relevant versions.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you ran
+      description: Commands and settings, in order.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened
+      description: Include errors and any changes you had to make.
+    validations:
+      required: true
+  - type: textarea
+    id: measurements
+    attributes:
+      label: Measurements
+      description: Values with units, number of runs and how you measured them.
+    validations:
+      required: false
+  - type: dropdown
+    id: access
+    attributes:
+      label: Further testing
+      description: Could you run more tests on this hardware?
+      options:
+        - Yes
+        - Possibly
+        - No
+    validations:
+      required: true
+  - type: textarea
+    id: interests
+    attributes:
+      label: Interests
+      description: Any connection to the maker or seller of the hardware.
+    validations:
+      required: false
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Before submitting
+      options:
+        - label: I agree to follow the [Code of Conduct](https://github.com/farabi-labs/.github/blob/main/CODE_OF_CONDUCT.md).
+          required: true
+        - label: This issue contains no passwords, access keys or private data.
+          required: true
