@@ -10,8 +10,8 @@ This file and the rest of this repository become public when it is pushed.
 |---|---|---|
 | Organization documents and issue forms | Drafted; owner approval needed | Owner |
 | Founder name and contact address | Done; the address is temporary until the lab has a domain | Owner |
-| GitHub organization `farabi-labs` | Not started | Owner |
-| Transfer of `farabi` | Not started; needs the organization | Owner |
+| GitHub organization `farabi-labs` | Done | Owner |
+| Transfer of `farabi` | Not started; waits for the open work in `farabi` to be merged | Owner |
 | `.github` repository published | Not started; needs approval and the transfer | Owner |
 | `farabi-research` repository published | Not started; needs content approval | Owner |
 | Hugging Face organization `farabi-labs` | Not started | Owner |
@@ -20,8 +20,8 @@ This file and the rest of this repository become public when it is pushed.
 | FTR-001 | Not published. [RESEARCH CONTENT: title, current state and link] | Research agent drafts, owner approves |
 | Experiment records | [RESEARCH CONTENT: list of records and current state] | Research agent drafts, owner approves |
 | Website | Built in a separate local repository, `farabi-labs/website`; not deployed; tagline set, mission needs the owner's approval | Owner approves and publishes |
-| Soundtrack | Not started, as far as this document records | Owner decides |
-| Launch video | Not started, as far as this document records | Owner decides |
+| Soundtrack | Drafted; included in the launch video, rights not recorded | Owner |
+| Launch video | Drafted; on the unpublished website, rights not recorded | Owner |
 
 ## Decisions before starting
 
