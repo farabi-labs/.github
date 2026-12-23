@@ -65,9 +65,9 @@ body:
       label: Further testing
       description: Could you run more tests on this hardware?
       options:
-        - Yes
+        - "Yes"
         - Possibly
-        - No
+        - "No"
     validations:
       required: true
   - type: textarea
