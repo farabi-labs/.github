@@ -19,7 +19,7 @@ This file and the rest of this repository become public when it is pushed.
 | Roadmap | [RESEARCH CONTENT: current state and link] | Research agent drafts, owner approves |
 | FTR-001 | Not published. [RESEARCH CONTENT: title, current state and link] | Research agent drafts, owner approves |
 | Experiment records | [RESEARCH CONTENT: list of records and current state] | Research agent drafts, owner approves |
-| Website | In progress in a separate local repository; not deployed | Website agent builds, owner approves and publishes |
+| Website | Built in a separate local repository, `farabi-labs/website`; not deployed; tagline, mission and placeholders need the owner | Owner approves and publishes |
 | Soundtrack | Not started, as far as this document records | Owner decides |
 | Launch video | Not started, as far as this document records | Owner decides |
 
