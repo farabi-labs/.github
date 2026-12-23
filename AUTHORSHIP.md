@@ -37,4 +37,4 @@ AI agents did much of the engineering at Farabi Labs. AI systems are not listed 
 
 ## Disagreements
 
-Raise a credit question in the relevant issue or pull request, or write to [CONTACT]. Credit can be corrected after publication. The founder decides at present, as described in [GOVERNANCE](https://github.com/farabi-labs/.github/blob/main/GOVERNANCE.md).
+Raise a credit question in the relevant issue or pull request, or write to <rayyan.aquino26@gmail.com>. Credit can be corrected after publication. The founder decides at present, as described in [GOVERNANCE](https://github.com/farabi-labs/.github/blob/main/GOVERNANCE.md).

@@ -2,7 +2,7 @@
 
 ## Now
 
-Farabi Labs has one member, the founder, [FOUNDER NAME]. The founder decides what the lab works on, what is merged and published, who gets access, and how money and accounts are handled. There is no board, committee or vote.
+Farabi Labs has one member, the founder, Rayyan Aquino. The founder decides what the lab works on, what is merged and published, who gets access, and how money and accounts are handled. There is no board, committee or vote.
 
 This means there is no internal check on the founder's decisions. To make them easier to question:
 
@@ -21,7 +21,7 @@ Maintainers can step down at any time. The founder can remove access for inactiv
 
 ## Correcting published results
 
-Anyone can report a possible error by opening an issue in the repository where the result appears. If the report involves private information, write to [CONTACT].
+Anyone can report a possible error by opening an issue in the repository where the result appears. If the report involves private information, write to <rayyan.aquino26@gmail.com>.
 
 | Case | Action |
 |---|---|

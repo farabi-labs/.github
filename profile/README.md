@@ -19,4 +19,4 @@ Farabi Labs is an independent open-source research lab. It is currently one pers
 - How decisions are made: [GOVERNANCE](https://github.com/farabi-labs/.github/blob/main/GOVERNANCE.md)
 - How credit works: [AUTHORSHIP](https://github.com/farabi-labs/.github/blob/main/AUTHORSHIP.md)
 
-Contact: [CONTACT]
+Contact: <rayyan.aquino26@gmail.com>

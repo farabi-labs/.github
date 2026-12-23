@@ -20,7 +20,7 @@ This applies in all Farabi Labs repositories and other spaces run by the lab, an
 
 ## Reporting
 
-Write to [CONTACT] with what happened and any links. Reports go to the founder and are kept as private as possible. If you are in immediate danger, contact local emergency services.
+Write to <rayyan.aquino26@gmail.com> with what happened and any links. Reports go to the founder and are kept as private as possible. If you are in immediate danger, contact local emergency services.
 
 The founder may ask for a change in behaviour, remove content, or restrict or ban someone, and will consider the seriousness of the conduct and whether it was repeated. The person affected will normally be told the reason and may ask once for the decision to be reconsidered.
 

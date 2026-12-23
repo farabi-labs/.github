@@ -4,7 +4,7 @@
 
 Do not report a vulnerability in a public issue, discussion or pull request.
 
-Open the **Security** tab of the affected repository and use **Report a vulnerability**. If that button is not available, write to [CONTACT].
+Open the **Security** tab of the affected repository and use **Report a vulnerability**. If that button is not available, write to <rayyan.aquino26@gmail.com>.
 
 Include, where you can:
 
