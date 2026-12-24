@@ -2,6 +2,8 @@
 
 Farabi Labs is an independent open-source research lab. It is currently one person, the founder, working in public.
 
+Its mission is to rethink the architecture of the LLM at the smallest scale.
+
 **Pillars:** Modular intelligence. Compute-efficient agency. Hardware adaptability.
 
 ## Current state

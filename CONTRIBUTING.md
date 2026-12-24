@@ -4,23 +4,18 @@ Farabi Labs is run by one person, the founder. Contributions are welcome, but re
 
 By taking part you agree to follow the [Code of Conduct](https://github.com/farabi-labs/.github/blob/main/CODE_OF_CONDUCT.md).
 
-## Four ways to take part
+## Ways to contribute
 
-### Research
+- **Research.** [Propose an architectural hypothesis](https://github.com/farabi-labs/.github/blob/main/CONTRIBUTING-RESEARCH.md) or point out a problem in published work.
+- **Engineering.** Implement a module, make it run faster or use less memory, fix a bug, or improve tests or documentation. Small fixes can go straight to a pull request. For anything larger, open an issue first.
+- **Evaluation.** Independently repeat a published experiment using its [experiment record](https://github.com/farabi-labs/.github/blob/main/EXPERIMENT_TEMPLATE.md). Use the **Reproduction report** form even if the attempt fails.
+- **Compute.** Run an agreed experiment on different hardware. Use the **Hardware report** form to describe how the software behaves on your machine.
 
-Propose a question that an experiment could answer, or point out a problem in published work. Use the **Hypothesis** issue form. Say what result would show the idea to be wrong.
+See the [repository map](https://github.com/farabi-labs/.github/blob/main/REPOSITORIES.md) for where each kind of work belongs.
 
-### Engineering
+## Offering compute
 
-Fix a bug, improve tests or documentation, or make existing code easier to run. Small fixes can go straight to a pull request. For anything larger, open an issue first.
-
-### Evaluation
-
-Repeat a published experiment and report what happened. Use the **Reproduction report** form. A failed reproduction is as useful as a successful one.
-
-### Compute
-
-Run an agreed experiment on your own hardware, or report how the software behaves on it. Use the **Hardware report** form for behaviour on a machine. To offer machine time, open a blank issue with the hardware, how long it is available and any restrictions. Agree the experiment and budget before running anything. The lab does not pay for or reimburse compute.
+To offer machine time, open a blank issue with the hardware, how long it is available and any restrictions. Agree the experiment and budget before running anything. The lab does not pay for or reimburse compute.
 
 Never post passwords, access keys or private machine details in an issue.
 
