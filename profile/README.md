@@ -1,24 +1,38 @@
 # Farabi Labs
 
-Farabi Labs is an independent open-source research lab. It is currently one person, the founder, working in public.
+Farabi Labs is an independent, open-source AI research lab working to make capable intelligence accessible on the hardware people already own.
 
-Its mission is to rethink the architecture of the LLM at the smallest scale.
+We believe that many of the assumptions underlying modern language model architecture deserve further investigation. Our research explores how the individual components of a language model can be designed, evaluated, and assembled independently, and how these choices affect the capabilities of the resulting system.
 
-**Pillars:** Modular intelligence. Compute-efficient agency. Hardware adaptability.
+Our first objective is to achieve frontier-level agentic performance on consumer hardware.
 
-## Current state
+## Research
 
-- The main project is [farabi](https://github.com/farabi-labs/farabi), released under Apache-2.0.
-- Farabi-0 is a planned model. It has not been released.
-- Technical reports will be numbered from FTR-001. None has been published yet.
-- Unsuccessful experiments are published as well as successful ones.
+Our work is organized around three areas.
 
-## Where to start
+- **Modular intelligence.** How can we decompose language models into interchangeable components while preserving and improving their capabilities?
+- **Compute-efficient agency.** How much reasoning, planning, and tool use can we achieve within a fixed computational budget?
+- **Hardware adaptability.** How can we design models whose architecture reflects the resources available to the people running them?
 
-- Code: [farabi](https://github.com/farabi-labs/farabi)
-- Reports and experiment records: [farabi-research](https://github.com/farabi-labs/farabi-research)
-- Taking part: [CONTRIBUTING](https://github.com/farabi-labs/.github/blob/main/CONTRIBUTING.md)
-- How decisions are made: [GOVERNANCE](https://github.com/farabi-labs/.github/blob/main/GOVERNANCE.md)
-- How credit works: [AUTHORSHIP](https://github.com/farabi-labs/.github/blob/main/AUTHORSHIP.md)
+We conduct our research in public. We publish our methods, experimental configurations, and findings, including results that challenge our hypotheses.
 
-Contact: <rayyan.aquino26@gmail.com>
+## Projects
+
+| Project | Description |
+| --- | --- |
+| [farabi](https://github.com/farabi-labs/farabi) | An Apache-2.0 framework for building, modifying, training, and evaluating modular language models. |
+| [farabi-research](https://github.com/farabi-labs/farabi-research) | Our research agenda, experimental records, and technical reports. |
+
+Farabi-0, our first planned language model, is currently unreleased. Our first technical report, FTR-001, is forthcoming.
+
+## Working with us
+
+Farabi Labs is currently a founder-led, one-person research effort. We welcome contributions from researchers, engineers, students, and independent practitioners interested in advancing open language model research.
+
+If you're interested in working with us, we encourage you to read our [contribution guidelines](https://github.com/farabi-labs/.github/blob/main/CONTRIBUTING.md), [governance model](https://github.com/farabi-labs/.github/blob/main/GOVERNANCE.md), and [authorship policy](https://github.com/farabi-labs/.github/blob/main/AUTHORSHIP.md).
+
+For research inquiries and collaborations, contact [Rayyan Aquino](mailto:rayyan.aquino26@gmail.com).
+
+---
+
+*Knowledge is yours to assemble.*
