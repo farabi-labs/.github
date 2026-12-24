@@ -11,7 +11,7 @@ This file and the rest of this repository become public when it is pushed.
 | Organization documents and issue forms | Drafted; owner approval needed | Owner |
 | Founder name and contact address | Done; the address is temporary until the lab has a domain | Owner |
 | GitHub organization `farabi-labs` | Done | Owner |
-| Transfer of `farabi` | Not started; waits for the open work in `farabi` to be merged | Owner |
+| Transfer of `farabi` | Done 2026-12-24; PRs #6 and #7 merged to `main` (`f126a34`), repo now at `farabi-labs/farabi` | Owner |
 | `.github` repository published | Not started; needs approval and the transfer | Owner |
 | `farabi-research` repository published | Not started; needs content approval | Owner |
 | Hugging Face organization `farabi-labs` | Not started | Owner |
